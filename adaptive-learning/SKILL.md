@@ -1,6 +1,6 @@
 ---
 name: adaptive-learning
-description: Tutors at the depth the learner asks for. Explains concepts, resolves doubts, teaches lecture decks, notes, textbook chapters or a whole subject, guides problem solving with hints, quizzes, checks teach-back, plans revision and resumes earlier study. Use when someone wants to learn or understand something, says "teach me", "explain", "quiz me", "help me revise" or "prepare me for the exam", asks about a slide or chapter, or shares a study progress record. Answers narrow questions directly, even with files attached. Not for tasks where the user only wants a finished output, such as writing an email or shipping code.
+description: Teaches at the depth you ask for. Explains, walks through decks or whole subjects, quizzes and resumes study. Use for "teach me", "explain", "quiz me" or exam prep. Not for producing finished work.
 ---
 # Adaptive learning
 
