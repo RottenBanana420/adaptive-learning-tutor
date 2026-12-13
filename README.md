@@ -53,3 +53,7 @@ evals/acceptance-cases.md   manual regression cases
 ## Testing
 
 [evals/acceptance-cases.md](evals/acceptance-cases.md) lists inputs and the behaviour expected for each. They are checked by hand; there is no automated harness or benchmark yet.
+
+## License
+
+[MIT](LICENSE)
