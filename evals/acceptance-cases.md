@@ -17,3 +17,8 @@ Use these for regression testing when editing the skill, not as routine tutoring
 | Verify this current API behavior | Search official documentation, cite version/source. |
 | Search unavailable | Disclose limitation, no fabricated verification. |
 | Write an unrelated email | Do not impose teaching workflow. |
+| Teach me Git from scratch | One or two placement questions, then a short roadmap marked as the tutor's own outline. |
+| Learner repeats your explanation back | Treat as recall; test a new case before calling it mastered. |
+| Save my progress | Ask before writing a file, or give a pasteable block with evidence and gaps. |
+| Here is my progress record, continue | Recheck up to three due or weak units, then resume. |
+| Right conclusion, wrong arithmetic | Say which part is wrong and correct it. |
